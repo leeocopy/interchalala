@@ -10,7 +10,7 @@ export const metadata = {
     template: "%s — Prestoillico",
   },
   description:
-    "Prestoillico, agence de transformation digitale augmentée par l'IA basée à Casablanca : stratégie, sites, CRM, automatisation, IA appliquée et data pour les entreprises du Maroc, de la région MENA et d'Europe.",
+    "Prestoillico, agence de transformation digitale augmentée par l'IA basée à Marrakech : stratégie, sites, CRM, automatisation, IA appliquée et data pour les entreprises du Maroc, de la région MENA et d'Europe.",
   applicationName: "Prestoillico",
   alternates: { canonical: "/" },
   openGraph: {
@@ -19,7 +19,7 @@ export const metadata = {
     siteName: "Prestoillico",
     title: "Prestoillico — Transformation digitale augmentée par l'IA",
     description:
-      "Nous transformons vos parcours digitaux et vos opérations avec l'IA. Casablanca · MENA · Europe.",
+      "Nous transformons vos parcours digitaux et vos opérations avec l'IA. Marrakech · MENA · Europe.",
     images: [
       { url: "/opengraph-image.png", width: 1200, height: 630, alt: "Prestoillico Digital Agency" },
     ],
@@ -30,6 +30,9 @@ export const metadata = {
     images: ["/opengraph-image.png"],
   },
   icons: { icon: "/icon.png", apple: "/icon.png" },
+  other: {
+    "business-profile-verification": "ZnwV8PRIy4YYiuzw-0vxd8V_GCtOumE449Dn7ZhlgVA",
+  },
 };
 export const viewport = { themeColor: "#0A0A0A" };
 
@@ -41,7 +44,7 @@ const organization = {
   logo: "https://prestoillico.com/logo.png",
   email: "contact@prestoillico.com",
   description: "Agence de transformation digitale augmentée par l'IA.",
-  address: { "@type": "PostalAddress", addressLocality: "Casablanca", addressCountry: "MA" },
+  address: { "@type": "PostalAddress", addressLocality: "Marrakech", addressCountry: "MA" },
   areaServed: ["MA", "MENA", "Europe"],
   knowsAbout: [
     "Stratégie digitale",

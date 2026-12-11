@@ -105,7 +105,7 @@ const __turbopack = {
                       (0, t.jsx)("p", { className: "about-name", children: "PRESTOILLICO." }),
                       (0, t.jsx)("p", {
                         className: "about-role",
-                        children: "Agence digitale augmentée par l'IA. Casablanca · MENA & Europe.",
+                        children: "Agence digitale augmentée par l'IA. Marrakech · MENA & Europe.",
                       }),
                     ],
                   }),

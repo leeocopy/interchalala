@@ -465,7 +465,7 @@ const __turbopack = {
                         className: "hero-support",
                         children: (0, t.jsx)("p", {
                           children:
-                            "Agence de transformation digitale augmentée par l'IA : stratégie, sites, CRM, automatisation et data. Casablanca · MENA & Europe.",
+                            "Agence de transformation digitale augmentée par l'IA : stratégie, sites, CRM, automatisation et data. Marrakech · MENA & Europe.",
                         }),
                       }),
                       (0, t.jsxs)("a", {

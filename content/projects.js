@@ -159,7 +159,7 @@ export const projects = [
     duration: "5–8 semaines",
     team: "Chef de projet · Designer · Développeur front",
     context:
-      "Un site vitrine classique ne porte plus la marque. On construit une expérience immersive : hiérarchie visuelle forte, fil narratif au scroll, micro-interactions, performance et mesure — adaptée Casablanca / MENA / Europe.",
+      "Un site vitrine classique ne porte plus la marque. On construit une expérience immersive : hiérarchie visuelle forte, fil narratif au scroll, micro-interactions, performance et mesure — adaptée Marrakech / MENA / Europe.",
     challengeTitle: "Un site plat dans un marché saturé.",
     problem:
       "La marque a une offre solide, mais le site se confond avec les autres : peu de récit, zéro sensation, conversion faible sur mobile, analytics incomplets.",

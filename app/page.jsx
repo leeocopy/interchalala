@@ -21,7 +21,7 @@ import { Contact } from "@/components/rea/Contact";
 export const metadata = {
   title: { absolute: "Prestoillico — Transformation digitale augmentée par l'IA" },
   description:
-    "Stratégie digitale, sites et expériences, CRM, automatisation, IA appliquée et data : Prestoillico transforme vos parcours digitaux et vos opérations avec l'IA. Casablanca · MENA & Europe.",
+    "Stratégie digitale, sites et expériences, CRM, automatisation, IA appliquée et data : Prestoillico transforme vos parcours digitaux et vos opérations avec l'IA. Marrakech · MENA & Europe.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Prestoillico — Transformation digitale augmentée par l'IA",
